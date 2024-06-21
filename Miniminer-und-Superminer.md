@@ -60,7 +60,7 @@ Wer `superminer` ist, kann:
 - mit `/ban <name> <grund>` andere Spieler für 365 Tage bannen (nur über Spielername, nicht IP)
 - mit `/tempban <name> <grund>` andere Spieler für 24 Std. bannen (nur über Spielername, nicht IP)
 - mit `/unban <name>` einen Bann wieder aufheben
-- mit `/nonew [on/off]' kann man verhindern, dass neue Spieler den Servers betreten (speziell nach einem Bann sinnvoll)
+- mit `/nonew [on/off]` kann man verhindern, dass neue Spieler den Servers betreten (speziell nach einem Bann sinnvoll)
 
 ### Moderationsmodus
 
