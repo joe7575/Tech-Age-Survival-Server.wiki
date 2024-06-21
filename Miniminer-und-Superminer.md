@@ -17,6 +17,15 @@ Wer `miniminer` ist, kann:
 Superminer sind Spieler mit weiteren, zusätzlichen Rechten. Diese Spieler übernehmen auf dem Server
 die Rolle der Moderatoren.
 
+Supermimer/Moderatoren sind:
+
+- sebastian
+- Flitzpiepe
+- Michael_S
+- ds16 (inaktiv)
+- Smok (inaktiv)
+- Thomas-S (inaktiv)
+
 Wer `superminer` ist, kann:
 
 - sich mit `/spawndummy` einen Dummy setzen
