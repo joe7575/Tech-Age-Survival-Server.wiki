@@ -57,6 +57,10 @@ Wer `superminer` ist, kann:
 - mit `/mod_off` den Moderationsmodus deaktivieren
 - mit `/elevate_privs <Grund>` seine Rechte erhöhen, falls der Moderationsmodus aktiv ist.
 - mit `/immortal` sich selbst unverwundbar machen, um bspw. Knochen aus Lava zu fischen (gilt nur für diese eine Sitzung)
+- mit `/ban <name> <grund>` andere Spieler für 365 Tage bannen (nur über Spielername, nicht IP)
+- mit `/tempban <name> <grund>` andere Spieler für 24 Std. bannen (nur über Spielername, nicht IP)
+- mit `/unban <name>` einen Bann wieder aufheben
+- mit `/nonew [on/off]' kann man verhindern, dass neue Spieler den Servers betreten (speziell nach einem Bann sinnvoll)
 
 ### Moderationsmodus
 
@@ -151,25 +155,12 @@ bekommt er mehr wie 20 aber weniger wie 21 Punkte.
 Die 21 Punkte kann er nur erreichen, wenn er alles aus der Liste mindestens einmal aufgebaut hat.
 Es spielt also keine Rolle, wie oft ein bestimmter Block aufgebaut wurde.
 
-### Nonew
-
-Spieler mit "nonew" privs können:
-
-- mit `/nn_state on` den Server für neue Spieler sperren
-- mit `/nn_state off` den Server für neue Spieler wieder freigeben
-- Mit `nn_unblockall` kann man nach einer Blockphase alle geblockten Namen wieder löschen
-- Mit `/nn_list` die Liste der geblockten Spieler ausgeben
-
-Siehe auch https://github.com/taikedz-mt/nonew%0a%0a
-
 ### Weitere Rechte
 
 Alle Moderatoren haben folgende privs:
 
 - superminer
 - mimiminer
-- nonew
-- ban
 - kick
 - password
 - hyperloop
