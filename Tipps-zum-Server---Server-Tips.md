@@ -1,6 +1,6 @@
 ### Tipps vom Server (Deutsch) 
 
-**To the [English version](https://github.com/joe7575/Tech-Age-Survival-Server/wiki/Tipps-zum-Server---Server-Tips#server-tips-english-version))**
+**To the [English version](https://github.com/joe7575/Tech-Age-Survival-Server/wiki/Tipps-zum-Server---Server-Tips#server-tips-english-version)**
 
 - Auf diesem Server dreht sich alles um die Mod "Tech Age" [techage].
 - Techage ist eine Technik Mod mit 5 Technikzeitaltern.
