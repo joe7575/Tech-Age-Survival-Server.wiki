@@ -1,4 +1,4 @@
-### Tipps vom Server (Deutsch) 
+### Tipps zum Server (Deutsch) 
 
 **To the [English version](https://github.com/joe7575/Tech-Age-Survival-Server/wiki/Tipps-zum-Server---Server-Tips#server-tips-english-version)**
 
