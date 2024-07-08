@@ -38,7 +38,8 @@ Wer `superminer` ist, kann:
 - mit `/lock <name>` einen anderen Spieler in das Loch sperren
 - mit `/unlock <name>` wieder aus dem Loch befreien
 - mit `/getlocks` abfragen, welche Spieler aktuell im Loch stecken
-- mit `/getip <name>` die IP-Adresse des Spielers ausgeben
+- mit `/getip <name>` die IP-Adresse des Spielers ausgeben (zur Zeit leider wirkungslos, da alle Spieler die gleiche IPv6 Adresse haben)
+- mit `/getinfo <name>` Informationen zum Minetestprogramm des Spielers ausgeben
 - mit `/sm_tool` das Superminer Tool zum Inventar hinzufügen (zum Blöcke entfernen)
 - mit `/query <such-text>` alle Aktionen für die lokale Sektion anzeigen lassen
 - mit `/showinv <name>` das Inventory eines Spielers anzeigen
