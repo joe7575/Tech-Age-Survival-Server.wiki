@@ -63,6 +63,18 @@ Wer `superminer` ist, kann:
 - mit `/unban <name>` einen Bann wieder aufheben
 - mit `/nonew [on/off]` kann man verhindern, dass neue Spieler den Servers betreten (speziell nach einem Bann sinnvoll)
 
+### Nonew
+
+Mit `/nonew [on/off]` kann man verhindern, dass neue Spieler den Servers betreten können. 
+
+- mit `/nonew on` ist der Server für neue Spieler gesperrt
+- mit `/nonew off` ist der Server für neue Spieler wieder offen
+
+Wenn beim Betreten des Servers folgende Meldung angezeigt wird, ist der Server für neue Spieler gesperrt (gillt nur für Superminer).
+
+![grafik](https://github.com/user-attachments/assets/d55e3a72-7b88-454b-b17f-d7613911cd00)
+
+
 ### Moderationsmodus
 
 Im Moderationsmodus wird das private Inventar durch ein persönliches Moderations-Inventar ersetzt.
