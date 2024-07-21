@@ -62,6 +62,7 @@ Wer `superminer` ist, kann:
 - mit `/tempban <name> <grund>` andere Spieler für 24 Std. bannen (nur über Spielername, nicht IP)
 - mit `/unban <name>` einen Bann wieder aufheben
 - mit `/nonew [on/off]` kann man verhindern, dass neue Spieler den Servers betreten (speziell nach einem Bann sinnvoll)
+- mit `/newplayer <name>` kan man einen Spielernamen auf die Liste der neuen Sieler setzen
 
 ### Nonew
 
@@ -69,6 +70,7 @@ Mit `/nonew [on/off]` kann man verhindern, dass neue Spieler den Servers betrete
 
 - mit `/nonew on` ist der Server für neue Spieler gesperrt
 - mit `/nonew off` ist der Server für neue Spieler wieder offen
+- mit `/newplayer <name>` kan man einen Spielernamen auf die Liste der neuen Sieler setzen, der vom Server bei der Registierung akzeptiert wird
 
 Wenn beim Betreten des Servers folgende Meldung angezeigt wird, ist der Server für neue Spieler gesperrt (gillt nur für Superminer).
 
