@@ -95,9 +95,9 @@ Dadurch erhält man zusätzlich folgende Privilegien:
 
 Sobald man den Moderationsmodus verlässt, verliert man diese Privilegien wieder.
 
-### Sections
+### Query
 
-Die Mod sections speichert für alle Spieler alle place/dig Aktionen in ein File mit Spielername, Position und Datum.
+Der Server speichert für alle Spieler alle place/dig Aktionen in ein File mit Spielername, Position und Datum.
 Wenn also ein Vorfall war, dass bspw. ein unbekannter Spieler etwas abgebrochen hat, dann müsst ihr zu dieser Stelle gehen.
 Mit `/section` könnt ihr euch die Section anzeigen lassen und prüfen, ob die Stelle innerhalb der Section liegt.
 Wenn ja, könnt ihr für diese Section alle Spieleraktionen mit `/query` abfragen.
@@ -106,25 +106,37 @@ oder `/query <position>`
 
 Info: Die Daten werden bis zu eine Woche gespeichert und danach mit neuen Daten überschrieben.
 
-Sections sind Blöcke von der Größe 16x16x16, sind aber nicht mit Mapblocks identisch, sondern um 8 Blöcke versetzt.
-Das bedeutet, dass Sectiongrenzen immer mitten durch einen Mapblock gehen. Es gibt noch weitere Section Kommandos.
+### Sections
+
+Die Mod Sections ist eine Schutzmod um größere Bereiche in einem festem 16x16x16-Raster zu schützen. Beispiele sind der Spawn für und durch Moderatoren oder geplante Siedlungen für andere Spieler.
+
+Sections sind Blöcke von der Größe 16x16x16. Sie sind aber nicht mit Mapblocks identisch, sondern um 8 Blöcke versetzt.
+Das bedeutet, dass Sectiongrenzen immer mitten durch einen Mapblock gehen. Die Idee dahinter ist, dass viele Techage-Anlagen innerhalb eines Mapblocks aufgebaut werden sollten, so dass es zu keinen Teilausfällen kommen kann, wenn nicht alle Mapblocks einer Anlage geladen sind.
+
+Mit 4 Sections kann ein Mapblock für die Anlage mit ausreichend Rand für Gebäude, Wege, etc. geschützt werden.
+
+![Building plot](https://github.com/joe7575/sections/blob/master/screenshot.png)
+
+#### Kommandos
+
 Alle Kommandos beziehen sich immer auf die Section, in der man gerade steht.
+Die Kommandos lassen sich aber auch auf mehrere Sections anwenden. Dazu muss ein weiterer Parameter angegeben werden:
 
-Einige Kommandos lassen sich auch auf mehrere Sections anwenden. Dazu muss ein weiterer Parameter angegeben werden:
+- `1` bedeutet 1x1x1 Blöcke, also genau ein Block.
+- `2` bedeutet 2x2x2 Blöcke, also der Block, in dem man steht und zusätzlich ein Block in die 3 Richtungen, die näher zur aktuellen Position sind
+- `3` bedeutet 3x3x3 Blöcke, also der Block, in dem man steht und zusätzlich ein Block in alle Richtungen
+- `5` bedeutet 5x5x5 Blöcke, also der Block, in dem man steht und zusätzlich zwei Blöcke in alle Richtungen
 
-- `111` bedeutet 1x1x1 Blöcke, also genau ein Block. Dieser Parameter kann außer bei `section_change_owner` auch
-  weggelassen werden.
-- `333` bedeutet 3x3x3 Blöcke, also der Block, in dem man steht und zusätzlich ein Block in alle Richtungen
-- `555` bedeutet 5x5x5 Blöcke, also der Block, in dem man steht und zusätzlich zwei Blöcke in alle Richtungen
+Chat-Kommandos:
 
-- mit `/section_protect <111/333/555>` die Section(s) für superminer schützen (geht nur als superminer)
-- mit `/section_delete <111/333/555>` den Schutz der Section(s) löschen (kann nur der owner oder ein superminer)
-- mit `/section_test <111/333/555>` die Section(s) prüfen, ob sie geschützt ist/sind
-- mit `/section_change_owner <111/333/555> <name>` den Besitzer der Section(s) ändern (kann nur der owner oder ein superminer)
-- mit `/section_add_player <name>` einen weiteren Spieler in die Section aufnehmen (kann nur der owner oder ein superminer)
-- mit `/section_delete_player <name>` einen Spieler aus der Section löschen (kann nur der owner oder ein superminer)
-- mit `/section_info` anzeigen lassen, ob und für wen die Section geschützt ist
-- mit `/section_mark` die 4 Ecken der Section mit Wollblöcken markieren (geht nur als superminer)
+- `/section_info <1/2/3/5>` zeigt an, ob und für wen die Section(s) geschützt ist
+- `/section_mark` markiert die 4 Ecken der Section(s) mit Wollblöcken ('superminer' Rechte erforderlich)
+- `/section_protect <1/2/3/5>` schützt die Section(s) auf den eigenen Namen ('superminer' Rechte erforderlich)
+- `/section_change_owner <name> <1/2/3/5>` ändert den Besitzer der Section(s) (kann nur der Beitzer der Section oder ein Spieler mit 'superminer' Rechten)
+- `/section_add_player <name> <1/2/3/5>` fügt einen weiteren Spieler der/den Section(s) hinzu (kann nur der Beitzer der Section oder ein Spieler mit 'superminer' Rechten)
+- `/section_delete_player <name> <1/2/3/5>` löscht einen Spieler aus der Section (kann nur der Beitzer der Section oder ein Spieler mit 'superminer' Rechten)
+- `/section_delete <1/2/3/5>` löscht die Section(s) (kann nur der Beitzer der Section oder ein Spieler mit 'superminer' Rechten)
+
 
 ### Protection
 
